@@ -1,0 +1,6 @@
+Add your MP4 videos to this folder. Use these exact filenames to connect them to the website:
+interior-inspiration.mp4
+product-showcase.mp4
+china-sourcing.mp4
+
+The website video players are already configured.
